@@ -1,0 +1,8 @@
+screen-recorder-backend/
+│── server.js
+│── config/
+│    └── db.js
+│── models/
+│    └── Recording.js
+│── uploads/
+│── .env
